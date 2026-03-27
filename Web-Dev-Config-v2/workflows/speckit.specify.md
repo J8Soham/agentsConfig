@@ -36,8 +36,8 @@ Given that feature description, do this:
      - "Implement OAuth2 integration for the API" → "oauth2-integration"
 
 3. **Run the create-new-feature script** with the type and issue number:
-   - Run: `.specify/scripts/bash/create-new-feature.sh --json --type "<type>" --issue "<issue#>" --short-name "<short-name>" "<feature description>"`
-   - Example: `.specify/scripts/bash/create-new-feature.sh --json --type "feat" --issue "12" --short-name "learn-page" "Add learn page component"`
+   - Run: `.agent/scripts/bash/create-new-feature.sh --json --type "<type>" --issue "<issue#>" --short-name "<short-name>" "<feature description>"`
+   - Example: `.agent/scripts/bash/create-new-feature.sh --json --type "feat" --issue "12" --short-name "learn-page" "Add learn page component"`
    - The script will create branch `feat/12-learn-page` and spec dir `specs/12-learn-page/`
    - For single quotes in args like "I'm Groot", use escape syntax: e.g 'I'\''m Groot' (or double-quote if possible: "I'm Groot")
 
@@ -47,7 +47,7 @@ Given that feature description, do this:
    - You must only ever run this script once per feature
    - The feature scope on the branch MUST be limited to exactly what is described in the GitHub issue
 
-3. Load `.specify/templates/spec-template.md` to understand required sections.
+3. Load `.agent/templates/spec-template.md` to understand required sections.
 
 4. Follow this execution flow:
 

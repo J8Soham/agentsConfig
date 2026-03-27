@@ -1,5 +1,7 @@
 # README
 
+If it is a new project then run s/speckit.constitution first. 
+
 Hi there for this agentConfig I would recommend these commands in order:
 ```
 1. /speckit.specify & optional - /speckit.clarify
